@@ -1,0 +1,5 @@
+{
+  "name": "Gerador de Estratégias de Preço Dinâmico",
+  "description": "Simule preços ideais com base em custos, concorrência e demanda sazonal usando IA. Obtenha uma estratégia de preços completa, incluindo preço recomendado, faixa de preço e uma justificativa detalhada para otimizar seus lucros e posicionamento de mercado.",
+  "requestFramePermissions": []
+}
